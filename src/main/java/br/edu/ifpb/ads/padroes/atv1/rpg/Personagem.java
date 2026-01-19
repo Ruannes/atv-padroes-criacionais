@@ -17,7 +17,6 @@ public class Personagem implements Cloneable {
 
 
     // O construtor fica privado e recebe o Builder
-
     private Personagem(Builder builder) {
 
         this.nome = builder.nome;
