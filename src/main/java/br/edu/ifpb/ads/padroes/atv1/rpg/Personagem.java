@@ -33,6 +33,14 @@ public class Personagem implements Cloneable {
 
     }
 
+    public void setArma(Arma arma) {
+        this.arma = arma;
+    }
+
+    public void setVida(int vida) {
+        this.vida = vida;
+    }
+
 
     // Implementação do Padrão Builder
     public static class Builder {
